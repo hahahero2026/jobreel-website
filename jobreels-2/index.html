@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>job-video.de — Anonyme 9:16-Recruiting-Videos für Personalberater &amp; Headhunter</title>
+    <meta name="description" content="Besetzen Sie Mandate doppelt so schnell: Fotorealistische 9:16-Recruiting-Videos aus Ihrer bestehenden Stellenanzeige. 100 % anonym, ohne Drehtag beim Mandanten, 390,- € Festpreis.">
+    <link rel="stylesheet" href="css/style.css?v=2">
+</head>
+<body>
+
+    <!-- =======================================================================
+         MINIMALER HEADER (ENTKOPPELTE NAVIGATION — KEINE ABLENKUNG)
+         ======================================================================= -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand">
+                <span class="brand-name">job-video.de</span>
+                <span class="brand-sub">Recruiting-Videos für Personalberater</span>
+            </div>
+            <div class="header-trust-pill" aria-label="Festpreis">
+                <span class="trust-dot"></span>
+                390,- € Festpreis &bull; 100 % anonym
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ===================================================================
+             1. HERO-SECTION (ABOVE THE FOLD — 4C-FRAMEWORK)
+             =================================================================== -->
+        <section class="hero" id="top">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow">Für Personalberater &amp; Headhunter</p>
+                    <h1 class="hero-title">Besetzen Sie Mandate doppelt so schnell.</h1>
+                    <p class="hero-subtitle">
+                        Ich verwandle Ihre bestehenden Stellenanzeigen in fotorealistische 9:16-Recruiting-Videos.
+                        Ohne Drehtag beim Mandanten, absolut anonym zum Schutz Ihrer Provision – und für Sie mit null Vorbereitungsaufwand.
+                    </p>
+
+                    <div class="cta-block">
+                        <a href="https://www.linkedin.com/in/alexander-willbraender"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn-linkedin">
+                            <svg class="linkedin-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                            <span>In LinkedIn öffnen &amp; Stelle senden</span>
+                        </a>
+                        <p class="cta-microcopy">
+                            Senden Sie mir einfach den Link zur Stellenanzeige per LinkedIn-Nachricht.
+                            Alternativ gerne per E-Mail an
+                            <span class="safe-mail" data-encoded="YS53aWxsYnJhZW5kZXJAZ214Lm5ldA=="><noscript>a.willbraender [at] gmx.net</noscript></span>.
+                        </p>
+                    </div>
+
+                    <ul class="hero-trust-list">
+                        <li>
+                            <span class="check-icon" aria-hidden="true">✓</span>
+                            <span>Erstes visuelles Drehbuch (mit Szenenbildern) garantiert gratis</span>
+                        </li>
+                        <li>
+                            <span class="check-icon" aria-hidden="true">✓</span>
+                            <span>100 % diskret (keine Nennung Ihres Mandanten)</span>
+                        </li>
+                        <li>
+                            <span class="check-icon" aria-hidden="true">✓</span>
+                            <span>Transparenter Festpreis: 390,- € zzgl. MwSt.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="hero-media">
+                    <div class="phone-frame">
+                        <video id="heroVideo"
+                               class="hero-video"
+                               src="../jobreels-1/media/261028-03 Vertriebsingenieur Maschinenbau.mp4"
+                               poster="../jobreels-1/media/261028-03 Vertriebsingenieur Maschinenbau.webp"
+                               autoplay
+                               muted
+                               loop
+                               playsinline
+                               preload="metadata">
+                        </video>
+                        <div class="phone-topbar">
+                            <div class="phone-badge-top">Live-Muster</div>
+                            <div class="phone-controls">
+                                <button type="button" class="hero-audio-btn" id="heroAudioToggle" aria-label="Ton einschalten">
+                                    <svg class="icon-muted" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                                        <line x1="23" y1="9" x2="17" y2="15"></line>
+                                        <line x1="17" y1="9" x2="23" y2="15"></line>
+                                    </svg>
+                                    <svg class="icon-unmuted" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+                                        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                                        <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+                                        <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                                    </svg>
+                                    <span id="heroAudioLabel">Ton an</span>
+                                </button>
+                                <button type="button"
+                                        class="hero-expand-btn js-open-reel"
+                                        data-video="../jobreels-1/media/261028-03 Vertriebsingenieur Maschinenbau.mp4"
+                                        data-title="Vertriebsingenieur Maschinenbau (m/w/d)"
+                                        data-category="Industrie &amp; Technik"
+                                        aria-label="Mustervideo im Vollbild ansehen">
+                                    Vollbild
+                                </button>
+                            </div>
+                        </div>
+                        <div class="phone-caption">
+                            <strong>Vertriebsingenieur Maschinenbau (m/w/d)</strong>
+                            <span>100 % KI-generiert &bull; Ohne Mandantennennung</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================
+             2. DIE PAS-SEKTION (PROBLEM – AGITATE – SOLUTION)
+             =================================================================== -->
+        <section class="section section-alt" id="warum">
+            <div class="container">
+                <div class="section-header">
+                    <p class="eyebrow">Die Realität im Recruiting</p>
+                    <h2 class="section-title">Warum klassische Stellenanzeigen heute Provisionen kosten.</h2>
+                </div>
+
+                <div class="pas-grid">
+                    <!-- 2.1 PROBLEM -->
+                    <article class="pas-card">
+                        <span class="pas-tag pas-tag-problem">01 &bull; Das Problem</span>
+                        <h3>Textanzeigen gehen im Feed unter. Top-Kandidaten lesen keine PDFs.</h3>
+                        <p class="pas-lead">
+                            Passive Fach- und Führungskräfte überfliegen Textwüsten in Sekunden – und scrollen weiter.
+                        </p>
+                        <p class="pas-body">
+                            Tage voller Active Sourcing und Anzeigen auf Jobbörsen verpuffen. Das Resultat:
+                            sinkende Rücklaufquoten, zähe Prozesse und ungeduldige Auftraggeber.
+                        </p>
+                    </article>
+
+                    <!-- 2.2 AGITATE -->
+                    <article class="pas-card pas-card-agitate">
+                        <span class="pas-tag pas-tag-agitate">02 &bull; Das Anonymitäts-Paradoxon</span>
+                        <h3>Sie müssen begeistern – dürfen Ihren Mandanten aber nicht verraten.</h3>
+                        <p class="pas-lead">
+                            Ein klassischer Firmendreh verrät Ihren Kunden und gefährdet Ihre Provision.
+                        </p>
+                        <p class="pas-body">
+                            Die Notlösung – austauschbare Stock-Videos oder trockener Text – weckt keine Emotionen.
+                            Bleibt die Stelle monatelang offen, droht das Mandat zu kippen.
+                        </p>
+                    </article>
+
+                    <!-- 2.3 SOLUTION -->
+                    <article class="pas-card pas-card-solution">
+                        <span class="pas-tag pas-tag-solution">03 &bull; Die smarte Lösung</span>
+                        <h3>Fotorealistische Arbeitswelten bei 100 % Mandantenschutz.</h3>
+                        <p class="pas-lead">
+                            Ich erstelle für Ihr Mandat ein 9:16-Kurzvideo, das wechselwillige Kandidaten im Feed stoppt.
+                        </p>
+                        <p class="pas-body">
+                            Mit fotorealistischer KI bilde ich echte Aufgaben, Maschinen und Teams passgenau ab –
+                            ohne Drehteam vor Ort und ohne den Namen Ihres Mandanten zu nennen.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================
+             3. DER NULL-ARBEIT-FLOW (IN 3 SCHRITTEN ZUM FERTIGEN VIDEO)
+             =================================================================== -->
+        <section class="section" id="ablauf">
+            <div class="container">
+                <div class="section-header">
+                    <p class="eyebrow">Null Vorbereitungsaufwand</p>
+                    <h2 class="section-title">In 3 Schritten zum fertigen Video – ohne Ihre Zeit zu binden.</h2>
+                    <p class="section-lead">
+                        Sie müssen weder texten noch ein Storyboard entwerfen. Ich nehme einfach Ihre bestehende Stellenanzeige.
+                    </p>
+                </div>
+
+                <div class="steps-grid">
+                    <div class="step-card">
+                        <div class="step-number">1</div>
+                        <h3>Sie senden mir nur die Stellenanzeige</h3>
+                        <p>
+                            Schicken Sie mir einfach den Link zu Ihrem Stellenprofil oder das PDF via LinkedIn oder E-Mail.
+                            Sie müssen kein Briefing schreiben, keinen Fragebogen ausfüllen und keine Meetings einplanen.
+                        </p>
+                    </div>
+
+                    <div class="step-card">
+                        <div class="step-number">2</div>
+                        <h3>Ich entwickle Ihr visuelles Drehbuch</h3>
+                        <p>
+                            Ich analysiere Ihr Stellenangebot und visualisiere jede einzelne Szene mit fertigen Bildern,
+                            passgenauem Sprechertext und klarer Dramaturgie. Sie haben dabei keinerlei Aufwand.
+                        </p>
+                    </div>
+
+                    <div class="step-card">
+                        <div class="step-number">3</div>
+                        <h3>Visuelles Drehbuch prüfen &amp; durchstarten</h3>
+                        <p>
+                            Sie erhalten das komplette visuelle Drehbuch garantiert gratis vorab – und sehen Bild für Bild,
+                            wie Ihr Social-Recruiting-Video aussehen wird. Erst wenn Sie überzeugt sind, finalisiere ich das
+                            fertige 9:16-Video für LinkedIn, Instagram oder Ihre Direktansprache.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================
+             4. VIDEO-SHOWCASE: DIE 4 BRANCHEN-TABS (DARK CINEMA BAND)
+             =================================================================== -->
+        <section class="section section-dark" id="beispiele">
+            <div class="container">
+                <div class="section-header section-header-dark">
+                    <p class="eyebrow eyebrow-light">Direkter Qualitätsbeweis</p>
+                    <h2 class="section-title">Echte 9:16-Beispiele aus Ihrer Branche.</h2>
+                    <p class="section-lead">
+                        Wählen Sie Ihren Fachbereich und überzeugen Sie sich mit einem Klick von Bildqualität, Sprache und Wirkung.
+                    </p>
+                </div>
+
+                <!-- INTERAKTIVE TAB-LEISTE -->
+                <div class="tabs-bar" role="tablist" aria-label="Branchen-Auswahl">
+                    <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-tab="industrie">
+                        Industrie &amp; Technik
+                    </button>
+                    <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="bau">
+                        Bau, Handwerk &amp; Logistik
+                    </button>
+                    <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="it-finance">
+                        IT, Finance &amp; Legal
+                    </button>
+                    <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="medical">
+                        Medical &amp; Healthcare
+                    </button>
+                </div>
+
+                <!-- TAB 1: INDUSTRIE & TECHNIK -->
+                <div class="tab-panel is-active" id="tab-industrie" role="tabpanel">
+                    <div class="reel-grid">
+                        <article class="reel-card js-open-reel"
+                                 tabindex="0"
+                                 role="button"
+                                 data-video="../jobreels-1/media/261028-03 Vertriebsingenieur Maschinenbau.mp4"
+                                 data-title="Vertriebsingenieur Maschinenbau (m/w/d)"
+                                 data-category="Industrie &amp; Technik">
+                            <img src="../jobreels-1/media/261028-03 Vertriebsingenieur Maschinenbau.webp" alt="JobReel Vertriebsingenieur Maschinenbau" loading="lazy">
+                            <div class="reel-overlay">
+                                <span class="reel-tag">Technischer Vertrieb</span>
+                                <span class="reel-play" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                                </span>
+                                <div class="reel-meta">
+                                    <h4>Vertriebsingenieur Maschinenbau (m/w/d)</h4>
+                                    <span>9:16 Vertical &bull; 60s Master</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="reel-card js-open-reel"
+                                 tabindex="0"
+                                 role="button"
+                                 data-video="../jobreels-1/media/260821-01 JobReel CNC-Fräser.mp4"
+                                 data-title="CNC-5-Achs-Fräser (m/w/d)"
+                                 data-category="Industrie &amp; Technik">
+                            <img src="../jobreels-1/media/260821-01 JobReel CNC-Fräser.webp" alt="JobReel CNC-5-Achs-Fräser" loading="lazy">
+                            <div class="reel-overlay">
+                                <span class="reel-tag">Zerspanung &amp; Fertigung</span>
+                                <span class="reel-play" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                                </span>
+                                <div class="reel-meta">
+                                    <h4>CNC-5-Achs-Fräser (m/w/d)</h4>
+                                    <span>9:16 Vertical &bull; 60s Master</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="reel-card js-open-reel"
+                                 tabindex="0"
+                                 role="button"
+                                 data-video="../jobreels-1/media/260821-02 JobReel SPS.mp4"
+                                 data-title="SPS-Programmierer (m/w/d)"
+                                 data-category="Industrie &amp; Technik">
+                            <img src="../jobreels-1/media/260821-02 JobReel SPS.webp" alt="JobReel SPS-Programmierer" loading="lazy">
+                            <div class="reel-overlay">
+                                <span class="reel-tag">Automatisierung</span>
+                                <span class="reel-play" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                                </span>
+                                <div class="reel-meta">
+                                    <h4>SPS-Programmierer (m/w/d)</h4>
+                                    <span>9:16 Vertical &bull; 60s Master</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="reel-card js-open-reel"
+                                 tabindex="0"
+                                 role="button"
+                                 data-video="../jobreels-1/media/260821-03 JobReel Elektroniker.mp4"
+                                 data-title="Elektroniker Betriebstechnik (m/w/d)"
+                                 data-category="Industrie &amp; Technik">
+                            <img src="../jobreels-1/media/260821-03 JobReel Elektroniker.webp" alt="JobReel Elektroniker Betriebstechnik" loading="lazy">
+                            <div class="reel-overlay">
+                                <span class="reel-tag">Elektrotechnik</span>
+                                <span class="reel-play" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                                </span>
+                                <div class="reel-meta">
+                                    <h4>Elektroniker Betriebstechnik (m/w/d)</h4>
+                                    <span>9:16 Vertical &bull; 60s Master</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="reel-card js-open-reel"
+                                 tabindex="0"
+                                 role="button"
+                                 data-video="../jobreels-1/media/261009-04 Kalibrierungstechniker.mp4"
+                                 data-title="Kalibrierungstechniker (m/w/d)"
+                                 data-category="Industrie &amp; Technik">
+                            <img src="../jobreels-1/media/261009-04 Kalibrierungstechniker.webp" alt="JobReel Kalibrierungstechniker" loading="lazy">
+                            <div class="reel-overlay">
+                                <span class="reel-tag">Prüf- &amp; Messtechnik</span>
+                                <span class="reel-play" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                                </span>
+                                <div class="reel-meta">
+                                    <h4>Kalibrierungstechniker (m/w/d)</h4>
+                                    <span>9:16 Vertical &bull; 60s Master</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <a href="https://www.linkedin.com/in/alexander-willbraender"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="reel-cta-card">
+                            <span class="reel-cta-badge">Gratis Drehbuch</span>
+                            <h4>Ihr Industrie-Mandat als visuelles Drehbuch?</h4>
+                            <p>Senden Sie mir einfach Ihre Stellenanzeige – ich zeige Ihnen jede Szene vorab als Bild, gratis.</p>
+                            <span class="reel-cta-link">Auf LinkedIn senden &rarr;</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- TAB 2: BAU, HANDWERK & LOGISTIK -->
+                <div class="tab-panel" id="tab-bau" role="tabpanel" hidden>
+                    <div class="reel-grid">
+                        <article class="reel-card js-open-reel"
+                                 tabindex="0"
+                                 role="button"
+                                 data-video="media/261121-02 Teamleiter Logistik_comp.mp4"
+                                 data-title="Teamleiter Logistikzentrum (m/w/d)"
+                                 data-category="Bau, Handwerk &amp; Logistik">
+                            <img src="media/261121-02 Teamleiter Logistik.webp" alt="JobReel Teamleiter Logistikzentrum" loading="lazy">
+                            <div class="reel-overlay">
+                                <span class="reel-tag">Logistik &amp; Führung</span>
+                                <span class="reel-play" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                                </span>
+                                <div class="reel-meta">
+                                    <h4>Teamleiter Logistikzentrum (m/w/d)</h4>
+                                    <span>9:16 Vertical &bull; 60s Master</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="reel-card js-open-reel"
+                                 tabindex="0"
+                                 role="button"
+                                 data-video="../jobreels-1/media/261009-01 Projektleiter SF-Bau.mp4"
+                                 data-title="Projektleiter Schlüsselfertigbau (m/w/d)"
+                                 data-category="Bau, Handwerk &amp; Logistik">
+                            <img src="../jobreels-1/media/261009-01 Projektleiter SF-Bau.webp" alt="JobReel Projektleiter Schlüsselfertigbau" loading="lazy">
+                            <div class="reel-overlay">
+                                <span class="reel-tag">Schlüsselfertigbau</span>
+                                <span class="reel-play" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                                </span>
+                                <div class="reel-meta">
+                                    <h4>Projektleiter Schlüsselfertigbau (m/w/d)</h4>
+                                    <span>9:16 Vertical &bull; 60s Master</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <a href="https://www.linkedin.com/in/alexander-willbraender"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="reel-cta-card">
+                            <span class="reel-cta-badge">Gratis Drehbuch</span>
+                            <h4>Bau, Handwerk oder Logistik gesucht?</h4>
+                            <p>Ich visualisiere jede Szene Ihres Stellenangebots vorab im visuellen Drehbuch – gratis und ohne Vor-Ort-Dreh.</p>
+                            <span class="reel-cta-link">Stelle auf LinkedIn senden &rarr;</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- TAB 3: IT, FINANCE & LEGAL -->
+                <div class="tab-panel" id="tab-it-finance" role="tabpanel" hidden>
+                    <div class="reel-grid">
+                        <article class="reel-card js-open-reel"
+                                 tabindex="0"
+                                 role="button"
+                                 data-video="../jobreels-1/media/261028-02 IT-Leiter SAP Cloud.mp4"
+                                 data-title="IT-Leiter SAP Cloud (m/w/d)"
+                                 data-category="IT, Finance &amp; Legal">
+                            <img src="../jobreels-1/media/261028-02 IT-Leiter SAP Cloud.webp" alt="JobReel IT-Leiter SAP Cloud" loading="lazy">
+                            <div class="reel-overlay">
+                                <span class="reel-tag">IT &amp; Cloud</span>
+                                <span class="reel-play" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                                </span>
+                                <div class="reel-meta">
+                                    <h4>IT-Leiter SAP Cloud (m/w/d)</h4>
+                                    <span>9:16 Vertical &bull; 60s Master</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="reel-card js-open-reel"
+                                 tabindex="0"
+                                 role="button"
+                                 data-video="../jobreels-1/media/261009-02 Finanzbuchhalterin.mp4"
+                                 data-title="Finanzbuchhalter (m/w/d)"
+                                 data-category="IT, Finance &amp; Legal">
+                            <img src="../jobreels-1/media/261009-02 Finanzbuchhalterin.webp" alt="JobReel Finanzbuchhalter" loading="lazy">
+                            <div class="reel-overlay">
+                                <span class="reel-tag">Finance &amp; Accounting</span>
+                                <span class="reel-play" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                                </span>
+                                <div class="reel-meta">
+                                    <h4>Finanzbuchhalter (m/w/d)</h4>
+                                    <span>9:16 Vertical &bull; 60s Master</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <a href="https://www.linkedin.com/in/alexander-willbraender"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="reel-cta-card">
+                            <span class="reel-cta-badge">Gratis Drehbuch</span>
+                            <h4>IT-, Finance- oder Legal-Mandat?</h4>
+                            <p>Brechen Sie die InMail-Müdigkeit mit einem maßgeschneiderten 60s-Video. Erstes visuelles Drehbuch gratis.</p>
+                            <span class="reel-cta-link">Stelle auf LinkedIn senden &rarr;</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- TAB 4: MEDICAL & HEALTHCARE -->
+                <div class="tab-panel" id="tab-medical" role="tabpanel" hidden>
+                    <div class="reel-grid">
+                        <article class="reel-card js-open-reel"
+                                 tabindex="0"
+                                 role="button"
+                                 data-video="media/261121-01 Pflegefachkraft_comp.mp4"
+                                 data-title="Pflegefachkraft (m/w/d)"
+                                 data-category="Medical &amp; Healthcare">
+                            <img src="media/261121-01 Pflegefachkraft.webp" alt="JobReel Pflegefachkraft" loading="lazy">
+                            <div class="reel-overlay">
+                                <span class="reel-tag">Pflege &amp; Gesundheit</span>
+                                <span class="reel-play" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                                </span>
+                                <div class="reel-meta">
+                                    <h4>Pflegefachkraft (m/w/d)</h4>
+                                    <span>9:16 Vertical &bull; 60s Master</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="reel-card js-open-reel"
+                                 tabindex="0"
+                                 role="button"
+                                 data-video="../jobreels-1/media/261028-01 MTR Radiologie.mp4"
+                                 data-title="MTR Radiologie (m/w/d)"
+                                 data-category="Medical &amp; Healthcare">
+                            <img src="../jobreels-1/media/261028-01 MTR Radiologie.webp" alt="JobReel MTR Radiologie" loading="lazy">
+                            <div class="reel-overlay">
+                                <span class="reel-tag">Radiologie &amp; Klinik</span>
+                                <span class="reel-play" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                                </span>
+                                <div class="reel-meta">
+                                    <h4>MTR Radiologie (m/w/d)</h4>
+                                    <span>9:16 Vertical &bull; 60s Master</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <a href="https://www.linkedin.com/in/alexander-willbraender"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="reel-cta-card">
+                            <span class="reel-cta-badge">Gratis Drehbuch</span>
+                            <h4>Medizinische Fachkräfte gesucht?</h4>
+                            <p>Empathische, realistische Klinik- und Praxiswelten – jede Szene vorab im visuellen Drehbuch, gratis.</p>
+                            <span class="reel-cta-link">Stelle auf LinkedIn senden &rarr;</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================
+             5. PREISTRANSPARENZ & VALUE-STACK-BLOCK
+             =================================================================== -->
+        <section class="section" id="preis">
+            <div class="container">
+                <div class="section-header">
+                    <p class="eyebrow">Klare Konditionen</p>
+                    <h2 class="section-title">Spitzenqualität zum planbaren Festpreis.</h2>
+                    <p class="section-lead">
+                        Klassische Videodrehs kosten zwischen 3.000 € und 6.000 €, benötigen Wochen an Vorlaufzeit und binden
+                        wertvolle Ressourcen Ihres Mandanten. Bei mir gibt es keine „Preise auf Anfrage“-Schleifen.
+                    </p>
+                </div>
+
+                <div class="pricing-wrapper">
+                    <div class="pricing-compare">
+                        <div class="compare-card compare-old">
+                            <span class="compare-label">Klassisches Drehteam</span>
+                            <div class="compare-price">3.000 – 6.000 €</div>
+                            <ul class="compare-list">
+                                <li>Drehtag vor Ort beim Mandanten nötig</li>
+                                <li>Mandanten-Anonymität nicht möglich</li>
+                                <li>Wochenlange Abstimmung &amp; Bildrechte-Klärung</li>
+                                <li>Für normale Fachkraft-Mandate unwirtschaftlich</li>
+                            </ul>
+                        </div>
+
+                        <div class="compare-card compare-new">
+                            <div class="compare-top">
+                                <span class="compare-label compare-label-accent">Ihr fertiges 60s-JobReel</span>
+                                <div class="compare-price-main">390,- € <span>zzgl. MwSt. pro Video</span></div>
+                                <p class="compare-gratis-note">
+                                    Ihr erstes visuelles Drehbuch (mit Bildern zu jeder Szene Ihres Stellenangebots) ist garantiert gratis.
+                                </p>
+                            </div>
+
+                            <ul class="value-stack">
+                                <li>
+                                    <span class="check-icon" aria-hidden="true">✓</span>
+                                    <div>
+                                        <strong>Individuelle Konzeption &amp; Skript:</strong>
+                                        Passgenau auf Ihr Stellenprofil und die Zielgruppe formuliert.
+                                    </div>
+                                </li>
+                                <li>
+                                    <span class="check-icon" aria-hidden="true">✓</span>
+                                    <div>
+                                        <strong>Fotorealistische Arbeitswelten:</strong>
+                                        Maßgeschneiderte Szenen ohne Drehtag vor Ort und ohne Mandantennennung.
+                                    </div>
+                                </li>
+                                <li>
+                                    <span class="check-icon" aria-hidden="true">✓</span>
+                                    <div>
+                                        <strong>Professionelles Voiceover:</strong>
+                                        Markante, sympathische deutsche Sprecherstimmen mit natürlicher Betonung.
+                                    </div>
+                                </li>
+                                <li>
+                                    <span class="check-icon" aria-hidden="true">✓</span>
+                                    <div>
+                                        <strong>Mobile-First Schnitt (9:16):</strong>
+                                        Optimiert für die mobile Nutzung auf LinkedIn, Social Media &amp; Karriereseiten.
+                                    </div>
+                                </li>
+                                <li>
+                                    <span class="check-icon" aria-hidden="true">✓</span>
+                                    <div>
+                                        <strong>Dynamische Untertitelung:</strong>
+                                        Perfekt erfassbar für die über 80 % der Nutzer, die Videos stumm ansehen.
+                                    </div>
+                                </li>
+                                <li>
+                                    <span class="check-icon" aria-hidden="true">✓</span>
+                                    <div>
+                                        <strong>Rechtssicherheit (Art. 50 EU-KI-VO &amp; DSGVO):</strong>
+                                        Lückenlos konform, keine Rechte-Konflikte mit echten Mitarbeitern.
+                                    </div>
+                                </li>
+                            </ul>
+
+                            <div class="pricing-cta">
+                                <a href="https://www.linkedin.com/in/alexander-willbraender"
+                                   target="_blank"
+                                   rel="noopener noreferrer"
+                                   class="btn-linkedin btn-full">
+                                    <svg class="linkedin-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                                    </svg>
+                                    <span>Gratis visuelles Drehbuch über LinkedIn anfordern</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================
+             6. ÜBER MICH: IHR PERSÖNLICHER SPARRINGSPARTNER
+             =================================================================== -->
+        <section class="section section-alt" id="ueber-mich">
+            <div class="container about-box">
+                <div class="about-monogram" aria-hidden="true">AW</div>
+                <div class="about-content">
+                    <p class="eyebrow">Ihr direkter Ansprechpartner</p>
+                    <h2 class="section-title">Keine Agentur-Umwege. Ein fester Ansprechpartner.</h2>
+                    <p>
+                        Ich bin Alexander Willbränder – spezialisierter Freelancer für KI-gestütztes Video-Recruiting im B2B-Bereich
+                        mit über 40 Jahren Erfahrung als ausgebildeter Werbefachmann und Fotograf. Bei mir landen Sie nicht in der
+                        Warteschleife wechselnder Projektmanager oder Junior-Cutter.
+                    </p>
+                    <p>
+                        Ich kenne die Dynamik im Personalberater-Geschäft: Wenn Sie ein neues Mandat gewinnen, muss die Besetzung
+                        zügig vorangehen. Deshalb liefere ich schnell, verlässlich und direkt auf den Punkt – aus Windhagen für
+                        Personalberatungen im gesamten DACH-Raum.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================
+             7. HÄUFIGE FRAGEN (FAQ & EINWANDBEHANDLUNG)
+             =================================================================== -->
+        <section class="section" id="faq">
+            <div class="container faq-container">
+                <div class="section-header">
+                    <p class="eyebrow">Klarheit vorab</p>
+                    <h2 class="section-title">Häufige Fragen</h2>
+                </div>
+
+                <div class="faq-list">
+                    <details class="faq-item" open>
+                        <summary>Wie anonym ist das Video für meinen Mandanten wirklich?</summary>
+                        <div class="faq-answer">
+                            <p>
+                                Zu 100 %. Es tauchen weder Firmenlogos noch Firmennamen oder reale Mitarbeiter auf.
+                                Ich visualisiere die konkreten Aufgaben, Arbeitswelten und Benefits. Ihre Mandantenbeziehung
+                                und Ihre Provision bleiben lückenlos geschützt.
+                            </p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Ist das erste visuelle Drehbuch wirklich unverbindlich und gratis?</summary>
+                        <div class="faq-answer">
+                            <p>
+                                Ja. Ich erstelle Ihnen auf Basis Ihrer Stellenanzeige ein komplettes visuelles Drehbuch
+                                mit fertigen Szenenbildern, die jede einzelne Szene Ihres Stellenangebots vorab konkret
+                                sichtbar machen. Erst wenn Sie überzeugt sind und das Video einsetzen möchten, beauftragen
+                                Sie die finale Produktion für 390,- € zzgl. MwSt.
+                            </p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Wie viel Zeit muss ich investieren?</summary>
+                        <div class="faq-answer">
+                            <p>
+                                Praktisch null Minuten. Sie senden mir lediglich den Link zur Stellenausschreibung oder das PDF.
+                                Ich übernehme Anforderungsprofil-Analyse, Skripterstellung, Szenerie, Vertonung und Schnitt.
+                            </p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Entspricht das den Vorgaben der EU-KI-Verordnung und dem Datenschutz?</summary>
+                        <div class="faq-answer">
+                            <p>
+                                Vollständig. Die Videos entsprechen den Transparenzanforderungen nach Art. 50 der EU-KI-VO
+                                und sind DSGVO-konform. Da keine echten Mitarbeiter gefilmt werden, entfallen sämtliche
+                                Bildrechte-, DSGVO- und Einwilligungsthemen.
+                            </p>
+                            <p style="margin-top: 10px;">
+                                Für eine rechtssichere Veröffentlichung gemäß EU-KI-Verordnung (EU AI Act) werden Bilder und Videos
+                                mit einer dezenten, EU-konformen KI-Kennzeichnung versehen. So sind Sie und Ihr Mandant auf LinkedIn,
+                                Instagram &amp; Co. jederzeit rechtlich auf der sicheren Seite.
+                            </p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================
+             8. FINAL SINGLE-CTA BLOCK
+             =================================================================== -->
+        <section class="section final-cta" id="kontakt">
+            <div class="container final-cta-inner">
+                <p class="eyebrow eyebrow-light">Ohne Aufwand testen</p>
+                <h2 class="section-title">Starten Sie jetzt mit Ihrer aktuellen Vakanz.</h2>
+                <p class="final-cta-text">
+                    Senden Sie mir einfach den Link zur Stellenausschreibung – ich erstelle für Sie ein visuelles Drehbuch
+                    für Ihr Mandat – gratis – das genau zeigt, wie Ihr Social-Recruiting-Video aussehen kann.
+                </p>
+
+                <a href="https://www.linkedin.com/in/alexander-willbraender"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn-linkedin btn-linkedin-lg">
+                    <svg class="linkedin-icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                    </svg>
+                    <span>Nachricht auf LinkedIn senden</span>
+                </a>
+
+                <p class="final-cta-fallback">
+                    Lieber per E-Mail? Senden Sie den Link oder das PDF einfach an:
+                    <span class="safe-mail safe-mail-light" data-encoded="YS53aWxsYnJhZW5kZXJAZ214Lm5ldA=="><noscript>a.willbraender [at] gmx.net</noscript></span>
+                    – Sie erhalten innerhalb von 24 Stunden Rückmeldung.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- =======================================================================
+         FOOTER (RECHTLICHE PFLICHTANGABEN & EU-KI-VO TRANSPARENZHINWEIS)
+         ======================================================================= -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p class="footer-ai-note">
+                Hinweis zur Transparenz (Art. 50 EU-KI-Verordnung): Meine Bilder, Texte, Audios und Videos werden mithilfe generativer künstlicher Intelligenz erstellt.
+            </p>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Alexander Willbränder &bull; job-video.de</span>
+                <nav class="footer-legal" aria-label="Rechtliches">
+                    <a href="../impressum.html">Impressum</a>
+                    <span aria-hidden="true">|</span>
+                    <a href="../datenschutz.html">Datenschutz (DSGVO)</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =======================================================================
+         STICKY MOBILE SINGLE-CTA (ERSCHEINT BEIM SCROLLEN AUF MOBILGERÄTEN)
+         ======================================================================= -->
+    <div class="sticky-mobile-cta" id="stickyMobileCta" aria-hidden="true">
+        <a href="https://www.linkedin.com/in/alexander-willbraender"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn-linkedin btn-full">
+            <svg class="linkedin-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+            </svg>
+            <span>Stelle auf LinkedIn senden (Gratis Drehbuch)</span>
+        </a>
+    </div>
+
+    <!-- =======================================================================
+         9:16 CINEMA VIDEO-MODAL (LIGHTBOX)
+         ======================================================================= -->
+    <div class="video-modal" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+        <div class="video-modal-backdrop" id="modalBackdrop"></div>
+        <div class="video-modal-dialog">
+            <div class="video-modal-header">
+                <div>
+                    <span class="modal-category" id="modalCategory"></span>
+                    <h3 class="modal-title" id="modalTitle"></h3>
+                </div>
+                <button type="button" class="modal-close" id="modalClose" aria-label="Video schließen">&times;</button>
+            </div>
+            <div class="video-modal-stage">
+                <video id="modalVideo" controls playsinline></video>
+            </div>
+            <div class="video-modal-footer">
+                <a href="https://www.linkedin.com/in/alexander-willbraender"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn-linkedin btn-full">
+                    <svg class="linkedin-icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                    </svg>
+                    <span>Visuelles Drehbuch für mein Mandat anfordern</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/app.js?v=1"></script>
+    <script data-goatcounter="https://job-video.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
