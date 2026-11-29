@@ -1,0 +1,150 @@
+/* ==========================================================================
+   JOB-VIDEO.DE — Modulares Header-Stylesheet (für alle Seiten wiederverwendbar)
+   ========================================================================== */
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    border-bottom: 1px solid var(--border-light, #E2E8F0);
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding-top: 14px;
+    padding-bottom: 14px;
+}
+
+.brand-link {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    text-decoration: none;
+    color: inherit;
+    flex-shrink: 0;
+}
+
+.brand-name {
+    font-size: 1.15rem;
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    color: var(--ink-primary, #0F172A);
+    line-height: 1.2;
+}
+
+.brand-sub {
+    font-size: 0.8rem;
+    color: var(--ink-muted, #64748B);
+    font-weight: 500;
+    line-height: 1.25;
+}
+
+/* Desktop Navigation */
+.site-nav {
+    display: none;
+    align-items: center;
+    gap: 22px;
+}
+
+.site-nav a {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--ink-secondary, #334155);
+    text-decoration: none;
+    transition: color 0.18s ease;
+    white-space: nowrap;
+}
+
+.site-nav a:hover {
+    color: var(--linkedin-blue, #0A66C2);
+}
+
+.site-nav a.nav-btn-outline {
+    padding: 8px 14px;
+    border-radius: 9999px;
+    border: 1px solid var(--border-light, #CBD5E1);
+    color: var(--ink-primary, #0F172A);
+    background: #FFFFFF;
+    transition: border-color 0.18s ease, color 0.18s ease, background-color 0.18s ease;
+}
+
+.site-nav a.nav-btn-outline:hover {
+    border-color: var(--linkedin-blue, #0A66C2);
+    color: var(--linkedin-blue, #0A66C2);
+    background: #F0F7FF;
+}
+
+/* Mobile Menu Toggle Button */
+.nav-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 8px;
+    border: 1px solid var(--border-light, #E2E8F0);
+    background: #FFFFFF;
+    color: var(--ink-primary, #0F172A);
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.nav-toggle:hover {
+    background: var(--bg-subtle, #F8FAFC);
+}
+
+/* Mobile Dropdown Panel */
+.mobile-nav-panel {
+    border-top: 1px solid var(--border-light, #E2E8F0);
+    background: #FFFFFF;
+    padding: 12px 20px 18px;
+}
+
+.mobile-nav-panel[hidden] {
+    display: none !important;
+}
+
+.mobile-nav-list {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    max-width: var(--container-max, 1120px);
+    margin: 0 auto;
+}
+
+.mobile-nav-list a {
+    display: block;
+    padding: 11px 12px;
+    border-radius: 8px;
+    font-size: 0.96rem;
+    font-weight: 600;
+    color: var(--ink-primary, #0F172A);
+    text-decoration: none;
+}
+
+.mobile-nav-list a:hover {
+    background: var(--bg-subtle, #F8FAFC);
+    color: var(--linkedin-blue, #0A66C2);
+}
+
+/* Scroll Margin for Anchor Targets under Sticky Header */
+section[id] {
+    scroll-margin-top: 80px;
+}
+
+@media (min-width: 860px) {
+    .site-nav {
+        display: flex;
+    }
+
+    .nav-toggle,
+    .mobile-nav-panel {
+        display: none !important;
+    }
+}

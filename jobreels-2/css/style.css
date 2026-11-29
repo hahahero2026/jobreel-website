@@ -874,6 +874,17 @@ button {
     max-width: 860px;
 }
 
+.about-photo {
+    width: 128px;
+    height: 128px;
+    border-radius: 18px;
+    object-fit: cover;
+    object-position: center top;
+    border: 3px solid #FFFFFF;
+    box-shadow: 0 12px 28px -8px rgba(15, 23, 42, 0.22);
+    flex-shrink: 0;
+}
+
 .about-monogram {
     width: 72px;
     height: 72px;
@@ -894,8 +905,33 @@ button {
 }
 
 .about-content p {
-    font-size: 1.02rem;
+    font-size: 1rem;
     color: var(--ink-secondary);
+}
+
+.about-content .about-lead {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--ink-primary);
+    line-height: 1.55;
+}
+
+.about-badges {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 22px;
+}
+
+.about-badges li {
+    font-size: 0.84rem;
+    font-weight: 700;
+    color: var(--ink-primary);
+    background: #FFFFFF;
+    border: 1px solid var(--border-light);
+    padding: 7px 14px;
+    border-radius: var(--radius-pill);
 }
 
 /* --------------------------------------------------------------------------
