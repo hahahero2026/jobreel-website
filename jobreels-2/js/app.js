@@ -12,6 +12,42 @@
     'use strict';
 
     /* ----------------------------------------------------------------------
+       0. GoatCounter Analytics (nur Live-Domain, niemals auf localhost)
+       ---------------------------------------------------------------------- */
+    var host = window.location.hostname;
+    var isLocal = !host || host === 'localhost' || host === '127.0.0.1' || host === '::1' || host.slice(-6) === '.local';
+
+    if (!isLocal) {
+        var gcScript = document.createElement('script');
+        gcScript.setAttribute('data-goatcounter', 'https://job-video.goatcounter.com/count');
+        gcScript.async = true;
+        gcScript.src = 'https://gc.zgo.at/count.js';
+        document.head.appendChild(gcScript);
+    }
+
+    function slugify(str) {
+        return (str || 'unbekannt')
+            .toLowerCase()
+            .replace(/ä/g, 'ae')
+            .replace(/ö/g, 'oe')
+            .replace(/ü/g, 'ue')
+            .replace(/ß/g, 'ss')
+            .replace(/[^a-z0-9]+/g, '-')
+            .replace(/^-+|-+$/g, '');
+    }
+
+    function trackEvent(path, title) {
+        if (isLocal) return;
+        if (window.goatcounter && typeof window.goatcounter.count === 'function') {
+            window.goatcounter.count({
+                path: path,
+                title: title,
+                event: true
+            });
+        }
+    }
+
+    /* ----------------------------------------------------------------------
        1. Bot-Protected Email Rendering (.safe-mail)
        ---------------------------------------------------------------------- */
     document.querySelectorAll('.safe-mail[data-encoded]').forEach(function (el) {
@@ -20,11 +56,21 @@
             var link = document.createElement('a');
             link.href = 'mailto:' + email + '?subject=' + encodeURIComponent('Gratis visuelles Drehbuch für mein Suchmandat');
             link.textContent = email;
+            link.addEventListener('click', function () {
+                trackEvent('cta/email', 'CTA: E-Mail');
+            });
             el.textContent = '';
             el.appendChild(link);
         } catch (err) {
             // Fallback stays in <noscript>
         }
+    });
+
+    // Track LinkedIn CTA clicks
+    document.querySelectorAll('a[href*="linkedin.com/in/alexander-willbraender"]').forEach(function (link) {
+        link.addEventListener('click', function () {
+            trackEvent('cta/linkedin', 'CTA: LinkedIn Profil');
+        });
     });
 
     /* ----------------------------------------------------------------------
@@ -46,6 +92,7 @@
                 heroAudioToggle.setAttribute('aria-label', 'Ton ausschalten');
                 if (iconMuted) iconMuted.hidden = true;
                 if (iconUnmuted) iconUnmuted.hidden = false;
+                trackEvent('hero/ton-an', 'Hero Video: Ton eingeschaltet');
             } else {
                 heroAudioLabel.textContent = 'Ton an';
                 heroAudioToggle.setAttribute('aria-label', 'Ton einschalten');
@@ -63,7 +110,8 @@
 
     tabButtons.forEach(function (btn) {
         btn.addEventListener('click', function () {
-            var targetId = 'tab-' + btn.getAttribute('data-tab');
+            var tabKey = btn.getAttribute('data-tab');
+            var targetId = 'tab-' + tabKey;
 
             tabButtons.forEach(function (b) {
                 var active = b === btn;
@@ -76,6 +124,8 @@
                 panel.classList.toggle('is-active', match);
                 panel.hidden = !match;
             });
+
+            trackEvent('tab/' + tabKey, 'Branchen-Tab: ' + btn.textContent.trim());
         });
     });
 
@@ -105,6 +155,8 @@
         modalVideo.currentTime = 0;
         modal.hidden = false;
         document.body.style.overflow = 'hidden';
+
+        trackEvent('video/' + slugify(title), 'Video: ' + (title || 'JobReel'));
 
         modalVideo.play().catch(function () {});
         if (modalClose) modalClose.focus();
