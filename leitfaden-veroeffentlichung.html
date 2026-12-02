@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leitfaden zur rechtssicheren Veröffentlichung von JobReels (Stand November 2026)</title>
+  <meta name="robots" content="noindex, nofollow">
+  <style>
+    /* ==========================================================================
+       EDITIER-HINWEIS:
+       Dieses Dokument ist rein mit System-Schriftarten gestaltet (DSGVO-neutral,
+       funktioniert offline und online) und exakt auf 2 DIN-A4-Seiten im
+       Browser-Druck (Strg+P -> Als PDF speichern) optimiert.
+       ========================================================================== */
+
+    :root {
+      --bg-screen: #0f172a;
+      --paper-bg: #ffffff;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --text-light: #64748b;
+      --accent: #0284c7;
+      --accent-dark: #0369a1;
+      --accent-soft: #f0f9ff;
+      --border: #cbd5e1;
+      --border-soft: #e2e8f0;
+      --surface: #f8fafc;
+      --warn-bg: #fffbeb;
+      --warn-border: #f59e0b;
+      --ok-bg: #ecfdf5;
+      --ok-border: #10b981;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-screen);
+      color: var(--text-main);
+      font-size: 9.2pt;
+      line-height: 1.42;
+      padding: 20px 0 40px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Bildschirm-Hinweis oben (wird beim Drucken automatisch ausgeblendet) */
+    .screen-hint {
+      width: 210mm;
+      margin: 0 auto 12px;
+      padding: 8px 14px;
+      background: #1e293b;
+      color: #cbd5e1;
+      border: 1px solid #334155;
+      border-radius: 6px;
+      font-size: 8.5pt;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .screen-hint strong {
+      color: #ffffff;
+    }
+
+    /* DIN A4 Seiten-Container */
+    .a4-page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 0 auto 18px;
+      background: var(--paper-bg);
+      padding: 13mm 15mm 11mm;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      page-break-after: always;
+      break-after: page;
+    }
+
+    .a4-page:last-of-type {
+      page-break-after: auto;
+      break-after: auto;
+    }
+
+    /* Kopfbereich */
+    .doc-header {
+      border-bottom: 2px solid var(--text-main);
+      padding-bottom: 8px;
+      margin-bottom: 11px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 12px;
+    }
+
+    .doc-kicker {
+      font-size: 7.5pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-dark);
+      margin-bottom: 3px;
+    }
+
+    .doc-header h1 {
+      font-size: 15.5pt;
+      font-weight: 800;
+      color: var(--text-main);
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+
+    .doc-meta-badges {
+      display: flex;
+      gap: 5px;
+      flex-shrink: 0;
+    }
+
+    .pill {
+      font-size: 7.4pt;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .pill-accent {
+      background: var(--accent-soft);
+      border-color: #bae6fd;
+      color: var(--accent-dark);
+    }
+
+    .intro-lead {
+      background: var(--surface);
+      border-left: 3px solid var(--accent);
+      padding: 7px 11px;
+      margin-bottom: 11px;
+      font-size: 8.8pt;
+      color: var(--text-muted);
+    }
+
+    .intro-lead strong {
+      color: var(--text-main);
+    }
+
+    /* Abschnitts-Überschriften */
+    h2 {
+      font-size: 10.5pt;
+      font-weight: 800;
+      color: var(--text-main);
+      margin: 10px 0 6px;
+      padding-bottom: 3px;
+      border-bottom: 1px solid var(--border-soft);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .sec-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 17px;
+      height: 17px;
+      border-radius: 4px;
+      background: var(--text-main);
+      color: #ffffff;
+      font-size: 8pt;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    /* Frage-Antwort-Blöcke */
+    .qa-card {
+      margin-bottom: 8px;
+      padding: 7px 10px;
+      border: 1px solid var(--border-soft);
+      border-radius: 5px;
+      background: #ffffff;
+    }
+
+    .qa-question {
+      font-size: 9.1pt;
+      font-weight: 700;
+      color: var(--accent-dark);
+      margin-bottom: 3px;
+    }
+
+    .qa-answer p {
+      margin-bottom: 4px;
+    }
+
+    .qa-answer p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Plattform-Tabelle */
+    table.platform-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 5px;
+      margin-bottom: 4px;
+      font-size: 8.3pt;
+    }
+
+    table.platform-table th,
+    table.platform-table td {
+      border: 1px solid var(--border-soft);
+      padding: 5px 7px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    table.platform-table th {
+      background: var(--surface);
+      font-weight: 700;
+      color: var(--text-main);
+      font-size: 8pt;
+    }
+
+    .badge-inline {
+      display: inline-block;
+      font-size: 7.3pt;
+      font-weight: 700;
+      padding: 1px 5px;
+      border-radius: 3px;
+      background: #e0f2fe;
+      color: #0369a1;
+    }
+
+    /* Info- und Kopierboxen */
+    .copy-box {
+      background: var(--surface);
+      border: 1px dashed #94a3b8;
+      border-radius: 5px;
+      padding: 8px 11px;
+      margin: 6px 0 8px;
+      font-size: 8.5pt;
+      color: var(--text-main);
+    }
+
+    .copy-box-label {
+      font-size: 7.4pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent-dark);
+      margin-bottom: 4px;
+    }
+
+    .copy-box blockquote {
+      font-style: italic;
+      color: #1e293b;
+      line-height: 1.42;
+    }
+
+    /* 2-Spalten-Raster für Checkliste & Fristen */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 5px;
+    }
+
+    .info-box {
+      border: 1px solid var(--border-soft);
+      border-radius: 5px;
+      padding: 8px 10px;
+      background: var(--surface);
+      font-size: 8.3pt;
+    }
+
+    .info-box.ok {
+      background: var(--ok-bg);
+      border-color: #a7f3d0;
+    }
+
+    .info-box.warn {
+      background: var(--warn-bg);
+      border-color: #fde68a;
+    }
+
+    .info-box h3 {
+      font-size: 8.7pt;
+      font-weight: 800;
+      margin-bottom: 4px;
+      color: var(--text-main);
+    }
+
+    ul.compact {
+      padding-left: 15px;
+      margin: 0;
+    }
+
+    ul.compact li {
+      margin-bottom: 3px;
+    }
+
+    ul.compact li:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Rechtslinks */
+    .links-list {
+      list-style: none;
+      padding: 0;
+      margin: 4px 0 6px;
+      font-size: 8.1pt;
+    }
+
+    .links-list li {
+      margin-bottom: 3px;
+      padding-left: 10px;
+      position: relative;
+    }
+
+    .links-list li::before {
+      content: "→";
+      position: absolute;
+      left: 0;
+      color: var(--accent-dark);
+      font-weight: 700;
+    }
+
+    .links-list a {
+      color: var(--accent-dark);
+      text-decoration: none;
+      font-weight: 600;
+      word-break: break-all;
+    }
+
+    .links-list a:hover {
+      text-decoration: underline;
+    }
+
+    .url-print {
+      color: var(--text-light);
+      font-size: 7.5pt;
+      font-weight: 400;
+    }
+
+    /* Rechtlicher Hinweis & kleine Fußzeile */
+    .disclaimer-box {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      border-radius: 4px;
+      padding: 6px 9px;
+      font-size: 7.4pt;
+      color: var(--text-muted);
+      line-height: 1.35;
+      margin-top: 6px;
+    }
+
+    .doc-footer {
+      border-top: 1px solid var(--border-soft);
+      padding-top: 5px;
+      margin-top: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 7.3pt;
+      color: var(--text-light);
+      gap: 10px;
+    }
+
+    .doc-footer a {
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+
+    /* Druck-Optimierung (Browser Strg+P -> Als PDF speichern) */
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    @media print {
+      body {
+        background: #ffffff !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .screen-hint {
+        display: none !important;
+      }
+
+      .a4-page {
+        width: 210mm;
+        height: 295mm;
+        min-height: 295mm;
+        overflow: hidden;
+        margin: 0 !important;
+        box-shadow: none !important;
+        border: none !important;
+        padding: 12mm 14mm 10mm !important;
+      }
+
+      a {
+        color: var(--accent-dark) !important;
+        text-decoration: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="screen-hint">
+    <span><strong>Kunden-Leitfaden (2 Seiten DIN A4):</strong> Zum Exportieren einfach im Browser drucken (<strong>Strg + P</strong> &rarr; „Als PDF speichern“, Ränder: Keine / Standard, Hintergrundgrafiken an).</span>
+    <span>Stand: November 2026</span>
+  </div>
+
+  <!-- =========================================================================
+       SEITE 1: KOPFBEREICH, PLATTFORM-REGELN & KERNFRAGEN 1 BIS 3
+       ========================================================================= -->
+  <section class="a4-page">
+    <div>
+      <header class="doc-header">
+        <div>
+          <div class="doc-kicker">Praxis-Leitfaden für Personalberater &amp; Arbeitgeber</div>
+          <h1>Veröffentlichung &amp; Kennzeichnung<br>von KI Recruiting Videos</h1>
+        </div>
+        <div class="doc-meta-badges">
+          <span class="pill pill-accent">EU AI Act (Art. 50)</span>
+          <span class="pill">Stand: 11/2026</span>
+        </div>
+      </header>
+
+      <div class="intro-lead">
+        <strong>Warum dieser Leitfaden?</strong> Fotorealistische Recruiting-Videos (JobReels) schützen die Anonymität Ihres Mandanten, indem reale Arbeitswelten und Personen digital nachgebildet werden. Damit Sie beim Posten auf LinkedIn, Instagram, Facebook, TikTok sowie im Active Sourcing rechtlich auf der sicheren Seite bleiben, fasse ich hier die wichtigsten Fragen zusammen.
+      </div>
+
+      <h2><span class="sec-num">1</span> Plattform-Check: Instagram, Facebook, TikTok &amp; LinkedIn</h2>
+      <div class="qa-card">
+        <div class="qa-question">1. Was ist auf Instagram, Facebook, TikTok und LinkedIn jeweils zu beachten?</div>
+        <div class="qa-answer">
+          <p>Alle großen Netzwerke arbeiten inzwischen zweigleisig: <strong>automatische Erkennung</strong> von Datei-Metadaten (z.&nbsp;B. C2PA Content Credentials) plus <strong>manueller Upload-Schalter</strong> durch den Veröffentlicher. Verlassen Sie sich niemals nur auf die Automatik – beim Videoversand oder bei Plattform-Kompression gehen Metadaten oft verloren.</p>
+          <table class="platform-table">
+            <thead>
+              <tr>
+                <th style="width: 19%;">Plattform</th>
+                <th style="width: 46%;">Pflicht beim Upload / Posten</th>
+                <th style="width: 35%;">Wichtiger Praxis-Hinweis</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Instagram &amp; Facebook (Meta)</strong></td>
+                <td>Im Upload-/Veröffentlichungsdialog die KI-Kennzeichnung manuell aktivieren (einheitliches Label <span class="badge-inline">KI-Informationen</span> / <em>AI info</em>).</td>
+                <td>Bei geschalteten <strong>Paid Ads</strong> zusätzlich eigene Bewerber-Datenschutzerklärung &amp; Pixel-Consent auf der Zielseite beachten.</td>
+              </tr>
+              <tr>
+                <td><strong>TikTok</strong></td>
+                <td>Beim Teilen den expliziten Schalter <span class="badge-inline">KI-generierte Inhalte</span> (<em>AI-generated content</em>) aktivieren.</td>
+                <td>Zusätzlich im Begleittext den Hinweis auf KI-generiertes Video einfügen.</td>
+              </tr>
+              <tr>
+                <td><strong>LinkedIn</strong></td>
+                <td>Kein extra Schalter für KI-generierte Inhalte. Die Kennzeichnung erfolgt durch das KI-Logo im Video und einen offenlegenden Hinweis in der Beschreibung.</td>
+                <td><strong>Achtung Active Sourcing:</strong> In <strong>InMails / DMs</strong>, WhatsApp oder E-Mails: Den Hinweis auf KI-generiertes Video im Text einfügen.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <h2><span class="sec-num">2</span> Datei-Kennzeichnung vs. manueller Upload-Schalter</h2>
+      <div class="qa-card">
+        <div class="qa-question">2. Setzen wir das KI-Label beim Hochladen selbst, oder ist es schon in der Videodatei hinterlegt?</div>
+        <div class="qa-answer">
+          <p>Setzen Sie auf ein sicheres <strong>Zwei-Stufen-Prinzip („Double-Lock“)</strong>:</p>
+          <ul class="compact">
+            <li><strong>Bereits in meiner gelieferten Datei enthalten:</strong> In meinen Videos verwende ich ein <strong>eigenes, EU-konformes KI-Logo („AI GENERATED JOBREEL“)</strong>, das dauerhaft über die gesamte Laufzeit und immer im <strong>sicheren Bildbereich (Safe Zone)</strong> außerhalb aller Plattform-Buttons, Captions und Bedienelemente angezeigt wird – ebenso auf dem Thumbnail.</li>
+            <li><strong>Durch Sie beim Hochladen zu setzen:</strong> Den plattformeigenen KI-Schalter müssen Sie beim Veröffentlichen immer aktiv auswählen. Rechtlich haftet nach <strong>Art. 50 Abs. 4 EU-KI-Verordnung</strong> der <strong>Betreiber (also Sie als Veröffentlicher)</strong> – nicht das soziale Netzwerk.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2><span class="sec-num">3</span> Sichtbarer Hinweis im Video &amp; in der Beschreibung</h2>
+      <div class="qa-card">
+        <div class="qa-question">3. Empfehlen Sie zusätzlich einen sichtbaren Hinweis wie „KI-generiert“ im Video oder in der Beschreibung?</div>
+        <div class="qa-answer">
+          <p><strong>Ja, ausdrücklich – und zwar dauerhaft im laufenden Video.</strong> Nach Art. 50 Abs. 4 &amp; 5 der EU-KI-Verordnung und dem EU-Praxiskodex muss bei fotorealistischen synthetischen Videos („Deepfakes“) die KI-Herkunft <strong>spätestens beim ersten Kontakt eindeutig erkennbar</strong> sein. Da Nutzer im Feed oft mitten im Video einsteigen, genügt ein kurzer 1-Sekunden-Vorspann nicht. Deshalb blende ich ein EU-konformes KI-Logo durchgehend im geprüften Safe-Zone-Bereich ein, sodass es auf keinem Kanal von Plattform-Overlays verdeckt wird.</p>
+          <p>Ergänzend schützt ein kurzer Satz in der <strong>Video-Beschreibung (Caption)</strong> auch vor wettbewerbsrechtlichen Missverständnissen (§ 5 UWG – keine Täuschung über reale Betriebsräume).</p>
+        </div>
+      </div>
+
+      <div class="info-box ok">
+        <div class="copy-box-label">Kopiervorlage für Ihre Video-Beschreibung / Stellenanzeige (einfach übernehmen)</div>
+        <blockquote>„Hinweis zur Transparenz (Art. 50 EU-KI-Verordnung): Dieses Recruiting-Video wurde zum Schutz der Vertraulichkeit des Auftraggebers unter Einsatz generativer Künstlicher Intelligenz erstellt. Die gezeigte Persona, Stimme und Arbeitsumgebung sind fotorealistische, anonymisierte KI-Visualisierungen; alle genannten Aufgaben, Rahmenbedingungen und Vorteile beziehen sich auf die reale Vakanz.“</blockquote>
+      </div>
+    </div>
+
+    <footer class="doc-footer">
+      <span>Leitfaden Veröffentlichung KI-JobReels · Seite 1 von 2</span>
+      <span>Stand: November 2026 · Ohne Gewähr</span>
+    </footer>
+  </section>
+
+  <!-- =========================================================================
+       SEITE 2: AVATAR-FRAGE, REICHWEITE, RECHTSLAGE 2026/2027, LINKS & FOOTER
+       ========================================================================= -->
+  <section class="a4-page">
+    <div>
+      <h2><span class="sec-num">4</span> KI-Persona (Avatar) &amp; Verwechslungsgefahr</h2>
+      <div class="qa-card">
+        <div class="qa-question">4. Braucht die gezeigte Persona einen eigenen Hinweis, damit sie niemand für einen echten Mitarbeiter hält?</div>
+        <div class="qa-answer">
+          <p><strong>Ein eigener Namens-Disclaimer im Bild ist nicht nötig</strong>, sofern drei Regeln eingehalten werden: (1) Das <strong>dauerhafte, im sicheren Bildbereich platzierte KI-Logo</strong> bleibt während der gesamten Videolaufzeit gut sichtbar. (2) Die <strong>Video-Beschreibung</strong> enthält den oben genannten Transparenzhinweis zur synthetischen Persona. (3) Im Begleittext wird die KI-Persona <strong>nicht als real existierender Mitarbeiter</strong> des Mandanten bezeichnet. Damit vermeiden Sie zuverlässig sowohl Verstöße gegen den EU AI Act als auch gegen § 5 UWG (Irreführung).</p>
+        </div>
+      </div>
+
+      <h2><span class="sec-num">5</span> Auswirkungen der KI-Kennzeichnung auf die Reichweite</h2>
+      <div class="qa-card">
+        <div class="qa-question">5. Wirkt sich die Kennzeichnung nach Ihrer Erfahrung auf die Reichweite aus?</div>
+        <div class="qa-answer">
+          <ul class="compact">
+            <li><strong>Algorithmus-Ebene:</strong> Meta, LinkedIn und TikTok drosseln sauber gekennzeichnete Videos <strong>nicht pauschal</strong>. Im Gegenteil: Nur das bewusste Verschweigen erkennbarer KI-Inhalte oder generischer Massen-Spam wird abgestraft.</li>
+            <li><strong>Nutzer-Psychologie:</strong> Wissenschaftliche Auswertungen (u.&nbsp;a. 2026 zu Instagram und TikTok) zeigen bei allgemein emotionalen Lifestyle-Posts rund 7–8&nbsp;% weniger spontane Likes, wenn ein KI-Tag erscheint.</li>
+            <li><strong>Praxisvorteil im Recruiting:</strong> Bei der Fachkräfte-Suche zählen keine Like-Zahlen, sondern <strong>Aufgabenklarheit, Diskretion und Relevanz</strong>. Wenn Sie im Begleittext kurz erklären, dass die Visualisierung dem <strong>Mandantenschutz</strong> dient, wirkt das professionell und vertrauenswürdig.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2><span class="sec-num">6</span> Aktuelle Rechtslage (11/2026) &amp; kommende Gesetze (Ende 2026 – 2027)</h2>
+      <div class="grid-2">
+        <div class="info-box ok">
+          <h3>Was bereits gilt &amp; was entlastet</h3>
+          <ul class="compact">
+            <li><strong>Seit 2. August 2026 aktiv:</strong> Die Betreiber-Kennzeichnungspflicht (Art. 50 Abs. 4 EU AI Act) gilt ohne Übergangsfrist. In Deutschland überwacht die <strong>Bundesnetzagentur</strong> auf Basis des <strong>KI-MIG</strong> (seit Sommer 2026 in Kraft).</li>
+            <li><strong>Keine Hochrisiko-KI:</strong> Ein reines Recruiting-Marketingvideo ist <strong>kein</strong> Hochrisiko-KI-System nach Anhang III – solange kein automatisiertes Bewerber-Scoring oder -Screening dranhängt.</li>
+            <li><strong>Zurechnung &amp; Faktenprüfung:</strong> Nach aktueller Rechtsprechung (OLG Hamm, Mai 2026) haftet der Werbende für KI-Aussagen wie für eigenes Handeln. Prüfen Sie daher fachliche Fakten vor Freigabe exakt.</li>
+            <li><strong>Urheberrecht (AG München / OLG Düsseldorf 2026):</strong> Rein prompt-erzeugte Einzelclips haben keinen isolierten Urheberrechtsschutz; Sie erhalten von mir die Nutzungsrechte am produzierten <strong>Gesamtwerk</strong> (Skript, Schnitt, Komposition).</li>
+          </ul>
+        </div>
+        <div class="info-box warn">
+          <h3>Wichtige Termine ab Ende 2026 / 2027</h3>
+          <ul class="compact">
+            <li><strong>Ab 2. Dezember 2026 (Digital Omnibus, VO (EU) 2026/1744):</strong> Übergangsfrist für maschinenlesbare KI-Wasserzeichen (Art. 50 Abs. 2, z.&nbsp;B. C2PA) endet auch für ältere KI-Anbietermodelle (Interoperabilitätsfrist bis <strong>2. Februar 2027</strong>).</li>
+            <li><strong>Anfang 2027 (Entgelttransparenzrichtlinie 2023/970):</strong> Deutschland plant die Reform des EntgTranspG für Anfang 2027. Bereiten Sie sich darauf vor, Bewerbern das <strong>Einstiegsgehalt bzw. eine Gehaltsspanne</strong> vor dem Erstgespräch (ideal: direkt in der Stellenbeschreibung) zu nennen.</li>
+            <li><strong>Dauerpflicht AGG &amp; DSGVO:</strong> Stellentitel im Video und Post stets geschlechtsneutral mit <strong>(m/w/d)</strong> führen. Bei eigenen Bewerbungs-Landingpages oder Paid-Ad-Pixeln gilt Ihre eigene Datenschutzerklärung (Art. 13 DSGVO).</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2><span class="sec-num">7</span> Weiterführende offizielle Quellen &amp; Rechtsgrundlagen</h2>
+      <ul class="links-list">
+        <li>
+          <strong>EU-KI-Verordnung (Verordnung (EU) 2024/1689, Art. 50 Transparenzpflichten)</strong> – Amtsblatt der EU (EUR-Lex, Deutsch):<br>
+          <a href="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32024R1689" target="_blank" rel="noopener">https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32024R1689</a>
+        </li>
+        <li>
+          <strong>EU-Praxiskodex zur Transparenz KI-generierter Inhalte (Code of Practice)</strong> – Europäische Kommission / AI Office:<br>
+          <a href="https://digital-strategy.ec.europa.eu/en/policies/code-of-practice-transparency" target="_blank" rel="noopener">https://digital-strategy.ec.europa.eu/en/policies/code-of-practice-transparency</a>
+        </li>
+        <li>
+          <strong>Digital Omnibus on AI (Verordnung (EU) 2026/1744 – Übergangsfristen Art. 50)</strong> – Amtsblatt der EU (EUR-Lex, Deutsch):<br>
+          <a href="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32026R1744" target="_blank" rel="noopener">https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32026R1744</a>
+        </li>
+        <li>
+          <strong>Bundesnetzagentur – Künstliche Intelligenz &amp; Marktüberwachung (KI-MIG / AI Act)</strong> – Deutsche Aufsichtsbehörde:<br>
+          <a href="https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/KI/start.html" target="_blank" rel="noopener">https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/KI/start.html</a>
+        </li>
+        <li>
+          <strong>EU-Entgelttransparenzrichtlinie (Richtlinie (EU) 2023/970)</strong> – EUR-Lex (Deutsch):<br>
+          <a href="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32023L0970" target="_blank" rel="noopener">https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32023L0970</a>
+        </li>
+      </ul>
+    </div>
+
+    <div>
+      <div class="disclaimer-box">
+        <strong>Rechtlicher Hinweis (Haftungsausschluss):</strong> Dieses Informationsblatt dient ausschließlich der allgemeinen, unverbindlichen Orientierung bei der Veröffentlichung von KI-gestützten Recruiting-Videos auf Basis meiner Recherche zum Stand November 2026. Es stellt <strong>keine Rechtsberatung</strong> im Sinne des Rechtsdienstleistungsgesetzes (RDG) dar, begründet kein Mandatsverhältnis und ersetzt im konkreten Einzelfall nicht die Prüfung durch eine spezialisierte Rechtsanwaltskanzlei oder Ihren betrieblichen Datenschutzbeauftragten. Für die konkrete Ausgestaltung Ihrer Stellenanzeigen, Datenschutzhinweise und Werbekampagnen bleiben Sie als veröffentlichendes Unternehmen bzw. Personalberatung selbst verantwortlich.
+      </div>
+
+      <footer class="doc-footer">
+        <span>
+          Bereitgestellt über <strong>Job-Video.de</strong> · Alexander Willbränder · Heckener Str. 16, D-53578 Windhagen ·
+          E-Mail: <span class="safe-mail" data-encoded="YS53aWxsYnJhZW5kZXJAZ214Lm5ldA=="><noscript>a.willbraender [at] gmx.net</noscript></span>
+        </span>
+        <span>Seite 2 von 2</span>
+      </footer>
+    </div>
+  </section>
+
+  <script>
+    // Spam-Schutz für E-Mail-Adresse (funktioniert lokal und im Web ohne externe Skripte)
+    document.querySelectorAll('.safe-mail').forEach(function (el) {
+      var encoded = el.getAttribute('data-encoded');
+      if (!encoded) return;
+      try {
+        var mail = atob(encoded);
+        var link = document.createElement('a');
+        link.href = 'mailto:' + mail;
+        link.textContent = mail;
+        el.innerHTML = '';
+        el.appendChild(link);
+      } catch (e) {
+        // Fallback bleibt erhalten
+      }
+    });
+  </script>
+</body>
+</html>
