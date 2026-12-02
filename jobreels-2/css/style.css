@@ -746,18 +746,26 @@ button {
     display: grid;
     grid-template-columns: 1fr;
     gap: 24px;
-    align-items: start;
+    align-items: stretch;
 }
 
 .compare-card {
     border-radius: var(--radius-lg);
     padding: 30px 26px;
     border: 1px solid var(--border-light);
+    display: flex;
+    flex-direction: column;
 }
 
 .compare-old {
-    background: var(--bg-subtle);
+    background: #FFF7F7;
     color: var(--ink-secondary);
+    border: 2px solid rgba(220, 38, 38, 0.72);
+    box-shadow: 0 20px 50px -20px rgba(220, 38, 38, 0.14);
+}
+
+.compare-top-old {
+    border-bottom-color: rgba(220, 38, 38, 0.16);
 }
 
 .compare-label {
@@ -774,33 +782,62 @@ button {
     color: var(--linkedin-blue);
 }
 
-.compare-price {
-    font-size: 1.85rem;
-    font-weight: 800;
-    color: var(--ink-muted);
+.compare-label-danger {
+    color: #B91C1C;
+}
+
+.compare-price-old .strike-price {
+    display: block;
+    font-size: clamp(2.0rem, 3.6vw, 2.55rem);
+    font-weight: 850;
+    color: #7F1D1D;
     text-decoration: line-through;
-    margin-bottom: 20px;
+    text-decoration-thickness: 3px;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
 }
 
-.compare-list {
-    list-style: none;
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
+.compare-price-old .price-sub {
+    display: block;
     font-size: 0.95rem;
+    font-weight: 600;
+    color: #991B1B;
+    opacity: 0.8;
+    margin-top: 4px;
 }
 
-.compare-list li {
-    position: relative;
-    padding-left: 22px;
-}
-
-.compare-list li::before {
-    content: "✕";
-    position: absolute;
-    left: 0;
-    color: var(--accent-rose);
+.compare-risk-note {
+    margin-top: 12px;
+    font-size: 0.9rem;
     font-weight: 700;
+    color: #991B1B;
+    background: rgba(220, 38, 38, 0.09);
+    padding: 8px 12px;
+    border-radius: var(--radius-sm);
+    display: block;
+}
+
+.cross-icon {
+    width: 22px;
+    height: 22px;
+    border-radius: 999px;
+    background: rgba(220, 38, 38, 0.12);
+    color: #DC2626;
+    font-size: 0.75rem;
+    font-weight: 800;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.value-stack-old {
+    margin-bottom: 0;
+}
+
+.pricing-cta {
+    margin-top: auto;
 }
 
 .compare-new {
@@ -1200,7 +1237,7 @@ button {
     }
 
     .pricing-compare {
-        grid-template-columns: 5fr 7fr;
+        grid-template-columns: 1fr 1fr;
         gap: 28px;
     }
 
