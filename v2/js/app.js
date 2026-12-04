@@ -1,5 +1,5 @@
 /**
- * job-video.de (v2 / jobreels-2)
+ * job-video.de (v2 / v2)
  * Zero-Dependency Vanilla JS:
  * 1. Hero Mute/Unmute Toggle
  * 2. 4-Branch Industry Tabs

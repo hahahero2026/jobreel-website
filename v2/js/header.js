@@ -6,8 +6,8 @@
  *   <script src="js/header.js?v=1"></script>
  *
  * Attribute:
- *   data-home-base  : Relativer Pfad zur Startseite (z. B. "" auf index.html, "./" oder "../jobreels-2/")
- *   data-legal-base : Relativer Pfad zu impressum.html & datenschutz.html (z. B. "../" aus jobreels-2/, "" aus web/)
+ *   data-home-base  : Relativer Pfad zur Startseite (z. B. "" auf index.html, "./" oder "../v2/")
+ *   data-legal-base : Relativer Pfad zu impressum.html & datenschutz.html (z. B. "../" aus v2/, "" aus web/)
  */
 
 (function () {
