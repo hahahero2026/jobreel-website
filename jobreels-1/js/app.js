@@ -38,7 +38,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const reels = [];
     carouselCards.forEach(card => {
         const video = card.getAttribute('data-video');
-        const title = card.getAttribute('data-title') || 'JobReel';
+        const title = card.getAttribute('data-title') || 'Job-Video';
         if (video && !reels.some(r => r.video === video)) {
             reels.push({ video, title });
         }

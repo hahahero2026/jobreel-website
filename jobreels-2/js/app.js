@@ -149,14 +149,14 @@
             heroVideo.pause();
         }
 
-        modalTitle.textContent = title || 'JobReel Muster';
-        modalCategory.textContent = category || '9:16 JobReel';
+        modalTitle.textContent = title || 'Job-Video Muster';
+        modalCategory.textContent = category || '9:16 Job-Video';
         modalVideo.src = src;
         modalVideo.currentTime = 0;
         modal.hidden = false;
         document.body.style.overflow = 'hidden';
 
-        trackEvent('video/' + slugify(title), 'Video: ' + (title || 'JobReel'));
+        trackEvent('video/' + slugify(title), 'Video: ' + (title || 'Job-Video'));
 
         modalVideo.play().catch(function () {});
         if (modalClose) modalClose.focus();
